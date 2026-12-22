@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil Kumar Sahu - Personal Portfolio</title>
+    <style>
+        /*
+         * Practical 5 - Unit 5: Web Hosting and Deployment
+         * Personal Portfolio Website (HTML, CSS, JavaScript, student.json)
+         */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f4f8;
+            color: #222222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e3a5f;
+            color: #ffffff;
+            text-align: center;
+            padding: 28px 16px;
+        }
+
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            margin: 6px 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 14px;
+            color: #dbe4ee;
+        }
+
+        nav {
+            background-color: #152b47;
+            text-align: center;
+            padding: 10px 8px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 820px;
+            margin: 22px auto;
+            padding: 0 14px;
+        }
+
+        section {
+            background-color: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+            padding: 20px 24px;
+            margin-bottom: 18px;
+        }
+
+        section h2 {
+            margin-top: 0;
+            font-size: 20px;
+            color: #1e3a5f;
+            border-bottom: 2px solid #eef2f6;
+            padding-bottom: 6px;
+        }
+
+        .motto {
+            font-style: italic;
+            color: #334e68;
+            background-color: #f4f7fa;
+            border-left: 3px solid #1e3a5f;
+            padding: 8px 12px;
+            margin-top: 12px;
+        }
+
+        .edu-item {
+            padding: 10px 12px;
+            margin-bottom: 10px;
+            background-color: #f9fafb;
+            border: 1px solid #e1e6eb;
+            border-radius: 4px;
+        }
+
+        .edu-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .edu-item h3 {
+            margin: 0 0 4px 0;
+            font-size: 16px;
+            color: #1e3a5f;
+        }
+
+        .edu-item p {
+            margin: 2px 0;
+            font-size: 14px;
+        }
+
+        ul.simple-list {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+        }
+
+        ul.simple-list li {
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .two-col h3 {
+            margin: 8px 0 6px 0;
+            font-size: 15px;
+            color: #1e3a5f;
+        }
+
+        .contact-list p {
+            margin: 6px 0;
+            font-size: 14px;
+        }
+
+        .contact-list a {
+            color: #1e3a5f;
+        }
+
+        footer {
+            background-color: #1e3a5f;
+            color: #ffffff;
+            text-align: center;
+            padding: 14px;
+            font-size: 13px;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 4px 8px;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--
+        Practical 5 - Unit 5: Web Hosting and Deployment
+        Student Name: Nikhil Kumar Sahu
+        ERP Number: RU-26-00894
+    -->
+
+    <header>
+        <img src="data:image/jpeg;base64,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" alt="Portrait of Nikhil Kumar Sahu" class="profile-pic">
+        <h1 id="fullName">Nikhil Kumar Sahu</h1>
+        <p id="subHeading">B.Tech in Computer Science and Engineering (AI/ML) | 1st Year &ndash; 1st Semester</p>
+        <p id="collegeLine">Rungta International Skills University, Bhilai | ERP Number: RU-26-00894</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#events">Events &amp; Categories</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div id="aboutContent"></div>
+            <p class="motto" id="mottoText">&ldquo;Learn, Build, Innovate, and Grow.&rdquo;</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div id="educationContent"></div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul id="skillsList" class="simple-list"></ul>
+        </section>
+
+        <section id="events">
+            <h2>Events &amp; Categories</h2>
+            <div class="two-col">
+                <div>
+                    <h3>Events</h3>
+                    <ul id="eventsList" class="simple-list"></ul>
+                </div>
+                <div>
+                    <h3>Categories</h3>
+                    <ul id="categoriesList" class="simple-list"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-list" id="contactContent"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nikhil Kumar Sahu (RU-26-00894) | Unit 5: Web Hosting and Deployment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

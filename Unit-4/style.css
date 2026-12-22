@@ -1,0 +1,123 @@
+/* Unit 4: Interactive Simple Calculator - Simple Stylesheet */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f6;
+    color: #222222;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    background-color: #ffffff;
+    border: 2px solid #1e3a5f;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.calculator h1 {
+    margin: 0 0 6px 0;
+    font-size: 24px;
+    color: #1e3a5f;
+    text-align: center;
+}
+
+.subtitle {
+    margin: 0 0 18px 0;
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 9px 10px;
+    font-size: 15px;
+    border: 1px solid #b6c2cf;
+    border-radius: 4px;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #1e3a5f;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+button {
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #1e3a5f;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #152b47;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 8px;
+    background-color: #e9ecef;
+    color: #222222;
+    border: 1px solid #b6c2cf;
+}
+
+.clear-btn:hover {
+    background-color: #d6dce2;
+}
+
+.result-box {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #f4f7fa;
+    border: 1px solid #b6c2cf;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.result-box.error {
+    background-color: #fdecec;
+    border-color: #dc2626;
+    color: #991b1b;
+}
+
+.footer {
+    margin-top: 14px;
+    font-size: 12px;
+    color: #555555;
+    text-align: center;
+}

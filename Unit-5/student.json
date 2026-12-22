@@ -1,0 +1,63 @@
+{
+  "fullName": "Nikhil Kumar Sahu",
+  "erpNumber": "RU-26-00894",
+  "githubRepoUrl": "",
+  "githubPagesUrl": "",
+  "college": "Rungta International Skills University, Bhilai",
+  "program": "B.Tech in Computer Science and Engineering (AI/ML)",
+  "currentSemester": "1st Semester",
+  "academicSession": "2026–2027",
+  "collegeEmail": "nikhil.kumar.sahu@rungta.org",
+  "contactEmail": "nikhilkumarsahu0501@gmail.com",
+  "linkedin": "",
+  "city": "Bhilai, Chhattisgarh",
+  "currentDegreeYear": "1st Year – 1st Semester",
+  "education": [
+    {
+      "title": "Current Degree Year",
+      "detail": "1st Year – 1st Semester",
+      "institution": "Rungta International Skills University, Bhilai",
+      "extra": "B.Tech in Computer Science and Engineering (AI/ML) | Session: 2026–2027"
+    },
+    {
+      "title": "Class 12",
+      "detail": "PM SHRI SAGES Kumhari",
+      "institution": "Board: CGBSE",
+      "extra": "Passing Year: 2026 | Percentage: 83.4%"
+    },
+    {
+      "title": "Class 10",
+      "detail": "SAGES Kumhari",
+      "institution": "Board: CGBSE",
+      "extra": "Passing Year: 2024 | Percentage: 92.1%"
+    }
+  ],
+  "aboutMe": [
+    "Hello! I'm Nikhil Kumar Sahu, a passionate and enthusiastic first-year B.Tech student pursuing Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (AI/ML) at Rungta International Skills University, Bhilai.",
+    "I have a keen interest in technology, programming, and exploring how Artificial Intelligence can solve real-world problems. I enjoy learning new technologies, developing my coding skills, and working on creative projects.",
+    "Currently, I am building my foundation in Python, Web Development, and Problem Solving while exploring the world of AI and Machine Learning.",
+    "My goal is to continuously learn, grow as a developer, and turn innovative ideas into meaningful digital solutions."
+  ],
+  "motto": "Learn, Build, Innovate, and Grow.",
+  "skills": [
+    "Python Programming (Basics)",
+    "HTML",
+    "CSS",
+    "JavaScript (Basics)",
+    "Problem Solving",
+    "Git and GitHub (Basics)"
+  ],
+  "events": [
+    "Techfest 2026",
+    "Coding Competitions",
+    "Hackathons",
+    "Seminars and Webinars"
+  ],
+  "categories": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Web Development",
+    "Programming",
+    "Technology"
+  ]
+}

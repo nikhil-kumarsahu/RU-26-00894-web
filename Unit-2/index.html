@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techfest 2026 - Online Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--
+        Practical 2 - Unit 2: HTML5 Web Page Development
+        Create an Online Event Registration Page
+        Student Name: Nikhil Kumar Sahu
+        ERP Number: RU-26-00894
+    -->
+
+    <header class="header">
+        <h1>Techfest 2026</h1>
+        <p>Online Event Registration Page &mdash; Rungta International Skills University, Bhilai</p>
+        <p class="desc">
+            Register below to participate in college technical events including Coding Competitions,
+            Hackathons, and Seminars and Webinars.
+        </p>
+    </header>
+
+    <main class="container">
+        <h2>Participant Registration Form</h2>
+
+        <form action="#" method="get">
+            <div class="form-group">
+                <label for="name">Participant Name *</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="example@rungta.org" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category (Dropdown) *</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Select a Category --</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                    <option value="Machine Learning">Machine Learning</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Technology">Technology</option>
+                </select>
+            </div>
+
+            <fieldset class="form-group">
+                <legend>Event Selection (Radio Buttons) *</legend>
+                <label class="inline-option" for="event1">
+                    <input type="radio" id="event1" name="event" value="Coding Competitions" required>
+                    Coding Competitions
+                </label>
+                <label class="inline-option" for="event2">
+                    <input type="radio" id="event2" name="event" value="Hackathons">
+                    Hackathons
+                </label>
+                <label class="inline-option" for="event3">
+                    <input type="radio" id="event3" name="event" value="Seminars and Webinars">
+                    Seminars and Webinars
+                </label>
+            </fieldset>
+
+            <div class="form-group terms">
+                <label class="inline-option" for="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    I accept the event terms and conditions. *
+                </label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="btn-submit">Submit</button>
+                <button type="reset" class="btn-reset">Reset</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>Prepared by Nikhil Kumar Sahu (RU-26-00894) | Unit 2: HTML5 Web Page Development</p>
+    </footer>
+</body>
+</html>

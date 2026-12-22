@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card - Nikhil Kumar Sahu</title>
+    <style>
+        /*
+         * Practical 3 - Unit 3: CSS
+         * Design a Responsive Student Information Card
+         * Concepts used: Background colours, fonts, borders, spacing,
+         * CSS Box Model (margin, padding, border), Flexbox, Hover Effect, Media Query
+         */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eef2f6;
+            color: #222222;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            margin: 0 0 6px 0;
+            font-size: 26px;
+            color: #1e3a5f;
+            text-align: center;
+        }
+
+        .subtitle {
+            margin: 0 0 20px 0;
+            font-size: 14px;
+            color: #555555;
+            text-align: center;
+        }
+
+        /* Flexbox layout container */
+        .card-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* CSS Box Model: margin, padding, border */
+        .student-card {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 24px;
+            max-width: 680px;
+            width: 100%;
+            background-color: #ffffff;
+            margin: 10px;
+            padding: 24px;
+            border: 2px solid #1e3a5f;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* Hover effect on student card */
+        .student-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 22px rgba(30, 58, 95, 0.2);
+            border-color: #2563eb;
+        }
+
+        .photo-section {
+            flex-shrink: 0;
+            text-align: center;
+        }
+
+        .student-photo {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border: 3px solid #1e3a5f;
+            border-radius: 50%;
+            padding: 3px;
+            background-color: #ffffff;
+        }
+
+        .erp-tag {
+            margin-top: 8px;
+            padding: 4px 10px;
+            background-color: #1e3a5f;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .info-section {
+            flex: 1;
+        }
+
+        .info-section h2 {
+            margin: 0 0 8px 0;
+            font-size: 22px;
+            color: #1e3a5f;
+            border-bottom: 1px solid #d0d7de;
+            padding-bottom: 6px;
+        }
+
+        .info-section p {
+            margin: 6px 0;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .motto {
+            margin-top: 12px;
+            padding: 8px 10px;
+            background-color: #f4f7fa;
+            border: 1px dashed #9fb3c8;
+            font-style: italic;
+            color: #334e68;
+        }
+
+        .toggle-btn {
+            margin-top: 12px;
+            padding: 8px 14px;
+            background-color: #1e3a5f;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .toggle-btn:hover {
+            background-color: #152b47;
+        }
+
+        .skills-box {
+            margin-top: 12px;
+            padding: 10px 14px;
+            background-color: #f4f7fa;
+            border: 1px solid #d0d7de;
+            border-radius: 4px;
+        }
+
+        .skills-box h3 {
+            margin: 0 0 6px 0;
+            font-size: 14px;
+            color: #1e3a5f;
+        }
+
+        .skills-box ul {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 13px;
+        }
+
+        .skills-box li {
+            margin: 3px 0;
+        }
+
+        .footer {
+            margin-top: 18px;
+            font-size: 12px;
+            color: #555555;
+            text-align: center;
+        }
+
+        /* Media Query for Responsive Design */
+        @media (max-width: 600px) {
+            .student-card {
+                flex-direction: column;
+                text-align: center;
+                padding: 18px;
+            }
+
+            .info-section h2 {
+                text-align: center;
+            }
+
+            .skills-box {
+                text-align: left;
+            }
+
+            .student-photo {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--
+        Practical 3 - Unit 3: CSS
+        Student Name: Nikhil Kumar Sahu
+        ERP Number: RU-26-00894
+    -->
+
+    <h1>Student Information Card</h1>
+    <p class="subtitle">Rungta International Skills University, Bhilai</p>
+
+    <main class="card-container">
+        <div class="student-card">
+            <div class="photo-section">
+                <img src="data:image/jpeg;base64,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" alt="Photograph of Nikhil Kumar Sahu" class="student-photo">
+                <br>
+                <span class="erp-tag">RU-26-00894</span>
+            </div>
+
+            <div class="info-section">
+                <h2>Nikhil Kumar Sahu</h2>
+                <p><strong>ERP Number:</strong> RU-26-00894</p>
+                <p><strong>College:</strong> Rungta International Skills University, Bhilai</p>
+                <p><strong>Program:</strong> B.Tech in Computer Science and Engineering (AI/ML)</p>
+                <p><strong>Current Semester:</strong> 1st Semester (1st Year &ndash; 1st Semester)</p>
+                <p><strong>Academic Session:</strong> 2026&ndash;2027</p>
+                <p><strong>College Email:</strong> nikhil.kumar.sahu@rungta.org</p>
+                <p><strong>City:</strong> Bhilai, Chhattisgarh</p>
+                <p class="motto">&ldquo;Learn, Build, Innovate, and Grow.&rdquo;</p>
+
+                <button type="button" id="toggleSkillsBtn" class="toggle-btn">Show Skills</button>
+
+                <div id="skillsBox" class="skills-box" hidden>
+                    <h3>Skills</h3>
+                    <ul>
+                        <li>Python Programming (Basics)</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript (Basics)</li>
+                        <li>Problem Solving</li>
+                        <li>Git and GitHub (Basics)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Web Development Laboratory | RU-100-01-00002-V2 | Unit 3: CSS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
